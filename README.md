@@ -1,6 +1,6 @@
 # Palak Mahajan — Personal Portfolio
 
-A personal portfolio website built using **HTML5** and **CSS3** (without JavaScript), showcasing my background, education, technical skills, projects, certifications, achievements, hobbies, and contact details.
+A personal portfolio website built using HTML5 and CSS3, showcasing my background, education, technical skills, projects, certifications, achievements, hobbies, and contact details.
 
 ## Features
 - Sticky Navigation Bar & Smooth Scrolling: Quick section navigation and smooth scrolling (`scroll-behavior: smooth`) using pure HTML anchor links and CSS.
