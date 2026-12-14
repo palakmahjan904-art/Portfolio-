@@ -76,8 +76,10 @@ body {
   transition: color 0.2s ease;
 }
 
-.nav-links a:hover {
-  color: var(--text-main);
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--accent-bright);
+  font-weight: 600;
 }
 
 /* Hero */
