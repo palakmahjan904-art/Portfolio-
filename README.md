@@ -1,23 +1,38 @@
-# Palak Mahajan — Personal Portfolio
+# Palak Mahajan — Personal Portfolio (Multi-Page)
 
-A personal portfolio website built using HTML5 and CSS3, showcasing my background, education, technical skills, projects, certifications, achievements, hobbies, and contact details.
+A multi-page personal portfolio website built using HTML5 and CSS3 (without JavaScript), showcasing my introduction, background, education, skills, projects, certifications, achievements, hobbies, and contact information across dedicated pages.
 
-## Features
-- Sticky Navigation Bar & Smooth Scrolling: Quick section navigation and smooth scrolling (`scroll-behavior: smooth`) using pure HTML anchor links and CSS.
-- Hero & About Sections: Introduction, software development goal, and personal background.
-- Education Timeline: Academic progression across B.Tech (Computer Science and Engineering) and Class 12th & 10th.
-- Skills Showcase: Overview of programming languages and web fundamentals (C, C++, Python, HTML, CSS, JavaScript).
-- Projects Section: Highlights academic/hackathon and Python projects with feature lists and tech tags.
-- Certifications, Achievements & Hobbies:** Lists technical learning milestones, quiz participation, and personal interests.
-- Contact & Footer: Direct email, LinkedIn, and GitHub links along with a back-to-top anchor button.
+## Pages Included
+Home (`index.html`):** Hero section, software development goal, and quick navigation to projects and contact.
+
+About (`about.html`):** Personal introduction, learning journey, and interests & hobbies.
+
+Education (`education.html`):** Academic timeline covering B.Tech in Computer Science and Engineering along with Class 12th and Class 10th.
+
+Skills (`skills.html`):** Overview of programming languages and web fundamentals (C, C++, Python, HTML, CSS, JavaScript).
+
+Projects (`projects.html`):** Academic/hackathon and Python projects with key features and technology tags.
+
+Certifications (`certifications.html`):** Technical certifications, workshops, and learning milestones.
+
+Achievements (`achievements.html`):** Quiz participation and extracurricular activities.
+
+Contact (`contact.html`):** Email, LinkedIn, and GitHub contact details.
 
 ## Tech Stack
-- HTML5** (`index.html`)
-- CSS3** (`style.css`)
+**HTML5** (Multi-page structure)
+CSS3** (`style.css` shared stylesheet with sticky navigation and hover effects)
 
 ## Project Structure
-text
-Portfolio-
-index.html
-style.css
-README.md
+
+Portfolio-/
+├── index.html
+├── about.html
+├── education.html
+├── skills.html
+├── projects.html
+├── certifications.html
+├── achievements.html
+├── contact.html
+├── style.css
+└── README.md
