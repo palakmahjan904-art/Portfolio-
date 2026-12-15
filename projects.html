@@ -6,10 +6,19 @@
   <title>Projects | Palak Mahajan</title>
   <link rel="stylesheet" href="style.css" />
 </head>
+   
 <body id="top">
   <header class="navbar">
     <div class="container nav-inner">
       <a href="index.html" class="logo">Palak<span>.</span></a>
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
       <nav class="nav-links">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
@@ -40,6 +49,22 @@
               A multi-industry customer feedback platform designed to help organize feedback,
               identify sentiment, and support better customer responses.
             </p>
+
+            <div class="manual-slider" aria-label="FeedbackIQ Platform Screenshots">
+              <div class="manual-slide">
+                <img src="images/Screenshot 2026-12-15 165823.png" alt="FeedbackIQ dashboard and CSV preview" />
+              </div>
+              <div class="manual-slide">
+                <img src="images/Screenshot 2026-12-15 165958.png" alt="Sentiment share and urgency matrix charts" />
+              </div>
+              <div class="manual-slide">
+                <img src="images/Screenshot 2026-12-15 170031.png" alt="Red alert summary and action records table" />
+              </div>
+            </div>
+            <p class="slider-caption">
+              Drag or scroll horizontally inside the box to view all 3 screenshots.
+            </p>
+
             <ul class="bullet-list">
               <li>Sentiment analysis using a rule-based approach</li>
               <li>Detailed action record table</li>
@@ -85,13 +110,40 @@
   </main>
 
   <footer class="footer">
-    <div class="container footer-inner">
-      <div>
-        <p>Designed & developed by Palak Mahajan</p>
-        <p class="copyright">© 2026 Palak Mahajan. All rights reserved.</p>
+    <div class="container">
+      <div class="footer-top">
+        <h3 class="footer-heading">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="certifications.html">Certifications</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
       </div>
-      <a href="#top" class="back-to-top" aria-label="Back to top">↑</a>
+
+      <div class="footer-bottom">
+        <p class="copyright">© 2026 Palak Mahajan. Designed & developed by Palak Mahajan.</p>
+        <a href="#top" class="back-to-top" aria-label="Back to top">↑</a>
+      </div>
     </div>
   </footer>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const menuToggle = document.querySelector(".menu-toggle");
+      const navLinks = document.querySelector(".nav-links");
+
+      if (menuToggle && navLinks) {
+        menuToggle.addEventListener("click", (e) => {
+          e.preventDefault();
+          const isOpen = navLinks.classList.toggle("open");
+          menuToggle.setAttribute("aria-expanded", String(isOpen));
+        });
+      }
+    });
+  </script>
 </body>
 </html>

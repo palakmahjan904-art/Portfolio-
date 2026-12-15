@@ -6,10 +6,20 @@
   <title>Achievements | Palak Mahajan</title>
   <link rel="stylesheet" href="style.css" />
 </head>
+
+  
 <body id="top">
   <header class="navbar">
     <div class="container nav-inner">
       <a href="index.html" class="logo">Palak<span>.</span></a>
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
       <nav class="nav-links">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
@@ -31,6 +41,11 @@
 
         <div class="grid-3">
           <div class="card cert-card">
+            <img
+              src="images/Screenshot 2026-12-15 170842.png"
+              alt="QuizOff 2026 Certificate"
+              class="cert-img"
+            />
             <div class="badge-icon">AI</div>
             <h2>QuizOff 2026</h2>
             <p class="muted">Participation in India's Biggest AI Quiz – CampusCrml</p>
@@ -40,14 +55,42 @@
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div>
-        <p>Designed & developed by Palak Mahajan</p>
-        <p class="copyright">© 2026 Palak Mahajan. All rights reserved.</p>
+ <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <h3 class="footer-heading">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="certifications.html">Certifications</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
       </div>
-      <a href="#top" class="back-to-top" aria-label="Back to top">↑</a>
+
+      <div class="footer-bottom">
+        <p class="copyright">© 2026 Palak Mahajan. Designed & developed by Palak Mahajan.</p>
+        <a href="#top" class="back-to-top" aria-label="Back to top">↑</a>
+      </div>
     </div>
   </footer>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const menuToggle = document.querySelector(".menu-toggle");
+      const navLinks = document.querySelector(".nav-links");
+
+      if (menuToggle && navLinks) {
+        menuToggle.addEventListener("click", (e) => {
+          e.preventDefault();
+          const isOpen = navLinks.classList.toggle("open");
+          menuToggle.setAttribute("aria-expanded", String(isOpen));
+        });
+      }
+    });
+  </script>
+
 </body>
 </html>

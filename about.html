@@ -6,10 +6,20 @@
   <title>About Me | Palak Mahajan</title>
   <link rel="stylesheet" href="style.css" />
 </head>
+
+  
 <body id="top">
   <header class="navbar">
     <div class="container nav-inner">
       <a href="index.html" class="logo">Palak<span>.</span></a>
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
       <nav class="nav-links">
         <a href="index.html">Home</a>
         <a href="about.html" class="active">About</a>
@@ -49,6 +59,19 @@
 
     <section class="section">
       <div class="container">
+        <p class="eyebrow">FUTURE VISION</p>
+        <h2 class="section-title">Career <span>Goal</span></h2>
+
+        <div class="tags">
+          <span class="hobby-pill">Become a Software Engineer</span>
+          <span class="hobby-pill">Become a Web Developer</span>
+          <span class="hobby-pill">Build practical, responsive web applications</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
         <p class="eyebrow">BEYOND CODING</p>
         <h2 class="section-title">Interests <span>& Hobbies</span></h2>
 
@@ -62,13 +85,41 @@
   </main>
 
   <footer class="footer">
-    <div class="container footer-inner">
-      <div>
-        <p>Designed & developed by Palak Mahajan</p>
-        <p class="copyright">© 2026 Palak Mahajan. All rights reserved.</p>
+    <div class="container">
+      <div class="footer-top">
+        <h3 class="footer-heading">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="certifications.html">Certifications</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
       </div>
-      <a href="#top" class="back-to-top" aria-label="Back to top">↑</a>
+
+      <div class="footer-bottom">
+        <p class="copyright">© 2026 Palak Mahajan. Designed & developed by Palak Mahajan.</p>
+        <a href="#top" class="back-to-top" aria-label="Back to top">↑</a>
+      </div>
     </div>
   </footer>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const menuToggle = document.querySelector(".menu-toggle");
+      const navLinks = document.querySelector(".nav-links");
+
+      if (menuToggle && navLinks) {
+        menuToggle.addEventListener("click", (e) => {
+          e.preventDefault();
+          const isOpen = navLinks.classList.toggle("open");
+          menuToggle.setAttribute("aria-expanded", String(isOpen));
+        });
+      }
+    });
+  </script>
+
 </body>
 </html>

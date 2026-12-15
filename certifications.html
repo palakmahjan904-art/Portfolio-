@@ -6,10 +6,19 @@
   <title>Certifications | Palak Mahajan</title>
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body id="top">
   <header class="navbar">
     <div class="container nav-inner">
       <a href="index.html" class="logo">Palak<span>.</span></a>
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
       <nav class="nav-links">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
@@ -30,47 +39,110 @@
 
         <div class="grid-3">
           <div class="card cert-card">
+            <img
+              src="images/Screenshot 2026-12-15 170402.png"
+              alt="Microsoft Applied Skills Certificate"
+              class="cert-img"
+            />
             <div class="badge-icon">MS</div>
             <h2>Microsoft Applied Skills</h2>
             <p class="muted">Streamline Business Workflows with AI Chat</p>
           </div>
 
           <div class="card cert-card">
+            <img
+              src="images/Screenshot 2026-12-15 170457.png"
+              alt="Gemini Certified Student Certificate"
+              class="cert-img"
+            />
             <div class="badge-icon">G</div>
             <h2>Gemini Certified Student</h2>
             <p class="muted">Google for Education</p>
           </div>
 
           <div class="card cert-card">
+            <img
+              src="images/Screenshot 2026-12-15 170523.png"
+              alt="Tata Group Forage Certificate"
+              class="cert-img"
+            />
             <div class="badge-icon">T</div>
             <h2>Tata Group - Forage</h2>
             <p class="muted">GenAI Powered Data Analytics Job Simulation</p>
           </div>
 
           <div class="card cert-card">
-            <div class="badge-icon">PL</div>
-            <h2>Microsoft Power Platform Fundamentals</h2>
-            <p class="muted">PL-900 Certification Training, CDSI</p>
+            <img
+              src="images/Screenshot 2026-12-15 170249.png"
+              alt="Infosys Springboard Certificate"
+              class="cert-img"
+            />
+            <div class="badge-icon">IS</div>
+            <h2>Infosys Springboard</h2>
+            <p class="muted">Course Completion Certificate</p>
           </div>
 
           <div class="card cert-card">
+            <img
+              src="images/Screenshot 2026-12-15 170703.png"
+              alt="Microsoft Student Ambassadors Workshop Certificate"
+              class="cert-img"
+            />
             <div class="badge-icon">M&A</div>
             <h2>Microsoft Student Ambassadors Workshop</h2>
             <p class="muted">Multi-Agent Orchestration with GitHub Models & Paperclip</p>
+          </div>
+
+          <div class="card cert-card">
+            <img
+              src="images/Screenshot 2026-12-15 170543.png"
+              alt="CDGI Certificate"
+              class="cert-img"
+            />
+            <div class="badge-icon">CDGI</div>
+            <h2>Chameli Devi Group of Institutes</h2>
+            <p class="muted">Academic / Workshop Participation Certificate</p>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div>
-        <p>Designed & developed by Palak Mahajan</p>
-        <p class="copyright">© 2026 Palak Mahajan. All rights reserved.</p>
+ <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <h3 class="footer-heading">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="certifications.html">Certifications</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
       </div>
-      <a href="#top" class="back-to-top" aria-label="Back to top">↑</a>
+
+      <div class="footer-bottom">
+        <p class="copyright">© 2026 Palak Mahajan. Designed & developed by Palak Mahajan.</p>
+        <a href="#top" class="back-to-top" aria-label="Back to top">↑</a>
+      </div>
     </div>
   </footer>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const menuToggle = document.querySelector(".menu-toggle");
+      const navLinks = document.querySelector(".nav-links");
+
+      if (menuToggle && navLinks) {
+        menuToggle.addEventListener("click", (e) => {
+          e.preventDefault();
+          const isOpen = navLinks.classList.toggle("open");
+          menuToggle.setAttribute("aria-expanded", String(isOpen));
+        });
+      }
+    });
+  </script>
 </body>
 </html>
