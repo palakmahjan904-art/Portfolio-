@@ -5,9 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Palak Mahajan | Home</title>
   <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
 </head>
 
 <body id="top">
+  <!-- Subtle Interactive Background Layer -->
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="ambient-orb orb-sage"></span>
+    <span class="ambient-orb orb-oat"></span>
+    <span class="ambient-orb orb-cursor"></span>
+  </div>
+
   <header class="navbar">
     <div class="container nav-inner">
       <a href="index.html" class="logo">Palak<span>.</span></a>
@@ -19,7 +27,7 @@
       >
         ☰
       </button>
-      <nav class="nav-links">
+      <nav class="nav-links" aria-label="Primary Navigation">
         <a href="index.html" class="active">Home</a>
         <a href="about.html">About</a>
         <a href="education.html">Education</a>
@@ -32,25 +40,102 @@
     </div>
   </header>
 
-  <main>
+  <main class="site-main">
     <section class="hero">
-      <div class="container">
-        <p class="eyebrow">HELLO, I'M</p>
-        <h1 class="hero-title">Palak <span>Mahajan</span></h1>
-        <h2 class="hero-subtitle">Computer Science & Engineering Student</h2>
-        <p class="hero-desc">
-          I enjoy learning new technologies, solving problems, and building projects that turn
-          ideas into useful solutions. My career goal is to become a Software Developer.
-        </p>
-
-        <div class="hero-actions">
-          <a href="projects.html" class="btn btn-primary">View My Projects</a>
-          <a href="contact.html" class="btn btn-secondary">Contact Me</a>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow">HELLO, I'M</p>
+          <h1 class="hero-title">Palak <span>Mahajan</span></h1>
+          <p class="hero-subtitle">Computer Science & Engineering Student</p>
+          <div class="role-text">
+            Aspiring <span id="typing-text">Software Developer</span>
+          </div>
+          <p class="hero-desc">
+            I enjoy learning new technologies, solving problems, and building projects that turn
+            ideas into useful solutions. My career goal is to become a Software Developer.
+          </p>
+          <div class="hero-actions">
+            <a href="projects.html" class="btn btn-primary">View My Projects</a>
+            <a href="resume.html" class="btn btn-secondary">Resume</a>
+            <a href="contact.html" class="btn btn-secondary">Contact Me</a>
+          </div>
+          <p class="status-note">
+            <span class="status-dot"></span>
+            Currently learning and growing in technology
+          </p>
         </div>
 
-        <div class="status-note">
-          <span class="status-dot"></span>
-          <span>Currently learning and growing in technology</span>
+        <div class="profile-photo-frame">
+          <img src="images/palak.jpg" alt="Palak Mahajan portrait" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal-section">
+      <div class="container">
+        <h2 class="section-title">Mindset & <span>Focus</span></h2>
+        <p class="section-sub">
+          How I approach learning computer science, building web interfaces, and growing step by step.
+        </p>
+
+        <div class="info-grid-2">
+          <div class="card reveal-item">
+            <p class="card-label">COMPUTER SCIENCE JOURNEY</p>
+            <h3>Strong Fundamentals & Practice</h3>
+            <p class="muted">
+              As a Computer Science student, I focus on understanding core concepts clearly,
+              practicing programming regularly, and turning classroom learning into real projects.
+            </p>
+            <p class="thought-quote">
+              "Consistent daily practice turns unfamiliar concepts into calm confidence."
+            </p>
+          </div>
+
+          <div class="card reveal-item">
+            <p class="card-label">WEB DEVELOPMENT APPROACH</p>
+            <h3>Clean Structure & Usability</h3>
+            <p class="muted">
+              I care about readable layouts, balanced spacing, responsive behavior on smaller
+              screens, and thoughtful details that make a website pleasant to use.
+            </p>
+            <p class="thought-quote">
+              "Good design feels effortless when structure and clarity come first."
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal-section">
+      <div class="container">
+        <h2 class="section-title">Portfolio <span>Highlights</span></h2>
+        <div class="info-grid-3">
+          <div class="card reveal-item">
+            <div class="badge-icon">01</div>
+            <h3>Projects</h3>
+            <p class="muted">
+              Hands-on builds and academic work focused on logic, front-end layout, and practical
+              execution.
+            </p>
+          </div>
+
+          <div class="card reveal-item">
+            <div class="badge-icon">02</div>
+            <h3>Skills & Tools</h3>
+            <p class="muted">
+              Growing foundations in programming languages, web technologies, and structured
+              problem-solving.
+            </p>
+          </div>
+
+          <div class="card reveal-item">
+            <div class="badge-icon">03</div>
+            <h3>Certifications & Growth</h3>
+            <p class="muted">
+              Continuous learning through workshops, skill programs, milestones, and active skill
+              building.
+            </p>
+          </div>
         </div>
       </div>
     </section>
@@ -78,19 +163,5 @@
       </div>
     </div>
   </footer>
-  <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      const menuToggle = document.querySelector(".menu-toggle");
-      const navLinks = document.querySelector(".nav-links");
-
-      if (menuToggle && navLinks) {
-        menuToggle.addEventListener("click", (e) => {
-          e.preventDefault();
-          const isOpen = navLinks.classList.toggle("open");
-          menuToggle.setAttribute("aria-expanded", String(isOpen));
-        });
-      }
-    });
-  </script>
 </body>
 </html>

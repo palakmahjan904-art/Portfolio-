@@ -5,9 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Certifications | Palak Mahajan</title>
   <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
 </head>
 
 <body id="top">
+  <!-- Subtle Interactive Background Layer -->
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="ambient-orb orb-sage"></span>
+    <span class="ambient-orb orb-oat"></span>
+    <span class="ambient-orb orb-cursor"></span>
+  </div>
+
   <header class="navbar">
     <div class="container nav-inner">
       <a href="index.html" class="logo">Palak<span>.</span></a>
@@ -19,7 +27,7 @@
       >
         ☰
       </button>
-      <nav class="nav-links">
+      <nav class="nav-links" aria-label="Primary Navigation">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="education.html">Education</a>
@@ -32,117 +40,170 @@
     </div>
   </header>
 
-  <main>
+  <main class="site-main">
     <section class="section">
       <div class="container">
+        <p class="eyebrow">CREDENTIALS & CONTINUOUS LEARNING</p>
         <h1 class="section-title">Certifications <span>& Learning</span></h1>
+        <p class="section-sub">
+          Certificates, job simulations, and technical workshops completed alongside my B.Tech journey.
+        </p>
 
-        <div class="grid-3">
-          <div class="card cert-card">
+        <!-- Interactive Filter Tabs -->
+        <div class="tags reveal-item" id="cert-filters">
+          <button type="button" class="hobby-pill interactive-pill active-pill" data-cert-filter="all">
+            All (6)
+          </button>
+          <button type="button" class="hobby-pill interactive-pill" data-cert-filter="ai-data">
+            AI & Data
+          </button>
+          <button type="button" class="hobby-pill interactive-pill" data-cert-filter="workshops">
+            Workshops & Programs
+          </button>
+        </div>
+
+        <div class="grid-3 cert-grid">
+          <article class="card cert-card reveal-item" data-cert-category="ai-data">
             <img
               src="images/Screenshot 2026-12-15 170402.png"
               alt="Microsoft Applied Skills Certificate"
               class="cert-img"
             />
-            <div class="badge-icon">MS</div>
+            <div class="cert-card-top">
+              <div class="badge-icon">MS</div>
+              <span class="cert-domain">AI Workflows</span>
+            </div>
             <h2>Microsoft Applied Skills</h2>
             <p class="muted">Streamline Business Workflows with AI Chat</p>
-          </div>
+            <button type="button" class="cert-expand-btn" aria-expanded="false">
+              Key Takeaway +
+            </button>
+            <div class="cert-detail" hidden>
+              <p class="thought-quote">
+                "Practising prompt clarity and structured AI chat workflows helps turn routine tasks into organized steps."
+              </p>
+            </div>
+          </article>
 
-          <div class="card cert-card">
+          <article class="card cert-card reveal-item" data-cert-category="ai-data">
             <img
               src="images/Screenshot 2026-12-15 170457.png"
               alt="Gemini Certified Student Certificate"
               class="cert-img"
             />
-            <div class="badge-icon">G</div>
+            <div class="cert-card-top">
+              <div class="badge-icon">G</div>
+              <span class="cert-domain">Google for Education</span>
+            </div>
             <h2>Gemini Certified Student</h2>
             <p class="muted">Google for Education</p>
-          </div>
+            <button type="button" class="cert-expand-btn" aria-expanded="false">
+              Key Takeaway +
+            </button>
+            <div class="cert-detail" hidden>
+              <p class="thought-quote">
+                "Using AI thoughtfully as a study and brainstorming companion speeds up learning and idea structuring."
+              </p>
+            </div>
+          </article>
 
-          <div class="card cert-card">
+          <article class="card cert-card reveal-item" data-cert-category="ai-data">
             <img
               src="images/Screenshot 2026-12-15 170523.png"
               alt="Tata Group Forage Certificate"
               class="cert-img"
             />
-            <div class="badge-icon">T</div>
+            <div class="cert-card-top">
+              <div class="badge-icon">T</div>
+              <span class="cert-domain">Job Simulation</span>
+            </div>
             <h2>Tata Group - Forage</h2>
             <p class="muted">GenAI Powered Data Analytics Job Simulation</p>
-          </div>
+            <button type="button" class="cert-expand-btn" aria-expanded="false">
+              Key Takeaway +
+            </button>
+            <div class="cert-detail" hidden>
+              <p class="thought-quote">
+                "Simulated workplace tasks show how data insights and generative tools support clear decision-making."
+              </p>
+            </div>
+          </article>
 
-          <div class="card cert-card">
+          <article class="card cert-card reveal-item" data-cert-category="workshops">
             <img
               src="images/Screenshot 2026-12-15 170249.png"
               alt="Infosys Springboard Certificate"
               class="cert-img"
             />
-            <div class="badge-icon">IS</div>
+            <div class="cert-card-top">
+              <div class="badge-icon">IS</div>
+              <span class="cert-domain">Course Completion</span>
+            </div>
             <h2>Infosys Springboard</h2>
             <p class="muted">Course Completion Certificate</p>
-          </div>
+            <button type="button" class="cert-expand-btn" aria-expanded="false">
+              Key Takeaway +
+            </button>
+            <div class="cert-detail" hidden>
+              <p class="thought-quote">
+                "Structured self-paced modules build steady habits and reinforce core technical concepts."
+              </p>
+            </div>
+          </article>
 
-          <div class="card cert-card">
+          <article class="card cert-card reveal-item" data-cert-category="workshops">
             <img
               src="images/Screenshot 2026-12-15 170703.png"
               alt="Microsoft Student Ambassadors Workshop Certificate"
               class="cert-img"
             />
-            <div class="badge-icon">M&A</div>
+            <div class="cert-card-top">
+              <div class="badge-icon">M&A</div>
+              <span class="cert-domain">Workshop</span>
+            </div>
             <h2>Microsoft Student Ambassadors Workshop</h2>
             <p class="muted">Multi-Agent Orchestration with GitHub Models & Paperclip</p>
-          </div>
+            <button type="button" class="cert-expand-btn" aria-expanded="false">
+              Key Takeaway +
+            </button>
+            <div class="cert-detail" hidden>
+              <p class="thought-quote">
+                "Exploring multi-agent workflows and GitHub-hosted models opened up new ways to think about modern tooling."
+              </p>
+            </div>
+          </article>
 
-          <div class="card cert-card">
+          <article class="card cert-card reveal-item" data-cert-category="workshops">
             <img
               src="images/Screenshot 2026-12-15 170543.png"
               alt="CDGI Certificate"
               class="cert-img"
             />
-            <div class="badge-icon">CDGI</div>
+            <div class="cert-card-top">
+              <div class="badge-icon">CDGI</div>
+              <span class="cert-domain">Campus Event</span>
+            </div>
             <h2>Chameli Devi Group of Institutes</h2>
             <p class="muted">Academic / Workshop Participation Certificate</p>
-          </div>
+            <button type="button" class="cert-expand-btn" aria-expanded="false">
+              Key Takeaway +
+            </button>
+            <div class="cert-detail" hidden>
+              <p class="thought-quote">
+                "Campus workshops and peer learning environments keep momentum strong throughout the semester."
+              </p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
   </main>
 
- <footer class="footer">
+  <footer class="footer">
     <div class="container">
       <div class="footer-top">
         <h3 class="footer-heading">Quick Links</h3>
         <ul class="footer-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="education.html">Education</a></li>
-          <li><a href="skills.html">Skills</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="certifications.html">Certifications</a></li>
-          <li><a href="achievements.html">Achievements</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-bottom">
-        <p class="copyright">© 2026 Palak Mahajan. Designed & developed by Palak Mahajan.</p>
-        <a href="#top" class="back-to-top" aria-label="Back to top">↑</a>
-      </div>
-    </div>
-  </footer>
-  <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      const menuToggle = document.querySelector(".menu-toggle");
-      const navLinks = document.querySelector(".nav-links");
-
-      if (menuToggle && navLinks) {
-        menuToggle.addEventListener("click", (e) => {
-          e.preventDefault();
-          const isOpen = navLinks.classList.toggle("open");
-          menuToggle.setAttribute("aria-expanded", String(isOpen));
-        });
-      }
-    });
-  </script>
-</body>
-</html>
+          <li><a href="education.html

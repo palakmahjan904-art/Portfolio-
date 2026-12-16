@@ -5,10 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Achievements | Palak Mahajan</title>
   <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
 </head>
 
-  
 <body id="top">
+  <!-- Subtle Interactive Background Layer -->
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="ambient-orb orb-sage"></span>
+    <span class="ambient-orb orb-oat"></span>
+    <span class="ambient-orb orb-cursor"></span>
+  </div>
+
   <header class="navbar">
     <div class="container nav-inner">
       <a href="index.html" class="logo">Palak<span>.</span></a>
@@ -20,7 +27,7 @@
       >
         ☰
       </button>
-      <nav class="nav-links">
+      <nav class="nav-links" aria-label="Primary Navigation">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="education.html">Education</a>
@@ -33,29 +40,64 @@
     </div>
   </header>
 
-  <main>
+  <main class="site-main">
     <section class="section">
       <div class="container">
         <p class="eyebrow">PARTICIPATION & ACTIVITIES</p>
         <h1 class="section-title">My <span>Achievements</span></h1>
+        <p class="section-sub">
+          Milestones from national quiz participation, AI exploration, and hands-on learning events.
+        </p>
 
-        <div class="grid-3">
-          <div class="card cert-card">
+        <div class="grid-2 achievement-showcase">
+          <article class="card cert-card reveal-item">
             <img
               src="images/Screenshot 2026-12-15 170842.png"
               alt="QuizOff 2026 Certificate"
               class="cert-img"
             />
-            <div class="badge-icon">AI</div>
+            <div class="achievement-top">
+              <div class="badge-icon">AI</div>
+              <span class="pill-badge">2026</span>
+            </div>
             <h2>QuizOff 2026</h2>
             <p class="muted">Participation in India's Biggest AI Quiz – CampusCrml</p>
-          </div>
+
+            <button
+              type="button"
+              class="achievement-toggle-btn"
+              aria-expanded="false"
+            >
+              Read Milestone Takeaway +
+            </button>
+
+            <div class="achievement-note" hidden>
+              <p class="thought-quote">
+                "Participating in AI-focused quizzes keeps curiosity sharp and connects classroom learning with real-world tech trends."
+              </p>
+            </div>
+          </article>
+
+          <aside class="card achievement-summary reveal-item">
+            <p class="card-label">MILESTONE REFLECTION</p>
+            <h3>Why Active Participation Matters</h3>
+            <p class="muted">
+              Stepping into quizzes, challenges, and technical events builds quick thinking,
+              confidence under time limits, and awareness of evolving topics like Artificial
+              Intelligence.
+            </p>
+            <ul class="bullet-list">
+              <li>Tested awareness across AI concepts and modern technology applications.</li>
+              <li>Documented participation with an official certificate entry.</li>
+              <li>Continuing to explore more technical quizzes, workshops, and skill builds.</li>
+            </ul>
+          </aside>
         </div>
       </div>
     </section>
   </main>
 
- <footer class="footer">
+  <footer class="footer">
     <div class="container">
       <div class="footer-top">
         <h3 class="footer-heading">Quick Links</h3>
@@ -77,20 +119,5 @@
       </div>
     </div>
   </footer>
-  <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      const menuToggle = document.querySelector(".menu-toggle");
-      const navLinks = document.querySelector(".nav-links");
-
-      if (menuToggle && navLinks) {
-        menuToggle.addEventListener("click", (e) => {
-          e.preventDefault();
-          const isOpen = navLinks.classList.toggle("open");
-          menuToggle.setAttribute("aria-expanded", String(isOpen));
-        });
-      }
-    });
-  </script>
-
 </body>
 </html>

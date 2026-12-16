@@ -5,9 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Education | Palak Mahajan</title>
   <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
 </head>
 
 <body id="top">
+  <!-- Subtle Interactive Background Layer -->
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="ambient-orb orb-sage"></span>
+    <span class="ambient-orb orb-oat"></span>
+    <span class="ambient-orb orb-cursor"></span>
+  </div>
+
   <header class="navbar">
     <div class="container nav-inner">
       <a href="index.html" class="logo">Palak<span>.</span></a>
@@ -19,7 +27,7 @@
       >
         ☰
       </button>
-      <nav class="nav-links">
+      <nav class="nav-links" aria-label="Primary Navigation">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="education.html" class="active">Education</a>
@@ -32,42 +40,134 @@
     </div>
   </header>
 
-  <main>
+  <main class="site-main">
     <section class="section">
       <div class="container">
         <p class="eyebrow">MY BACKGROUND</p>
-        <h1 class="section-title">Education</h1>
+        <h1 class="section-title">Academic <span>Education</span></h1>
+        <p class="section-sub">
+          My formal academic path from school foundations in Khargone to Computer Science & Engineering in Indore.
+        </p>
 
-        <div class="timeline">
-          <div class="timeline-item">
+        <!-- Interactive Filter Tabs -->
+        <div class="tags reveal-item" id="edu-filters">
+          <button type="button" class="hobby-pill interactive-pill active-pill" data-edu-filter="all">
+            All Milestones
+          </button>
+          <button type="button" class="hobby-pill interactive-pill" data-edu-filter="college">
+            Undergraduate (B.Tech)
+          </button>
+          <button type="button" class="hobby-pill interactive-pill" data-edu-filter="school">
+            Schooling (10th & 12th)
+          </button>
+        </div>
+
+        <div class="timeline edu-timeline">
+          <div class="timeline-item reveal-item" data-edu-category="college">
             <span class="timeline-dot"></span>
-            <div class="card">
-              <p class="card-label">CURRENTLY PURSUING</p>
-              <h2>Bachelor of Technology (B.Tech)</h2>
-              <p class="muted">Computer Science and Engineering</p>
-              <p class="muted">Chameli Devi Group of Institutes, Indore</p>
-              <span class="pill-badge">2nd Year</span>
+            <div class="card edu-card">
+              <div class="edu-header">
+                <div>
+                  <p class="card-label">CURRENTLY PURSUING</p>
+                  <h2>Bachelor of Technology (B.Tech)</h2>
+                  <p class="edu-branch">Computer Science and Engineering</p>
+                  <p class="muted">Chameli Devi Group of Institutes, Indore</p>
+                </div>
+                <span class="pill-badge">2nd Year</span>
+              </div>
+
+              <button type="button" class="edu-details-btn" aria-expanded="false">
+                View Key Focus Areas +
+              </button>
+              <div class="edu-extra" hidden>
+                <ul class="bullet-list">
+                  <li>Building core foundations in C, C++, Python, and structured problem-solving.</li>
+                  <li>Developing responsive front-end web projects using HTML, CSS, and JavaScript.</li>
+                  <li>Participating in technical workshops, coding practice, and certification programs.</li>
+                </ul>
+              </div>
             </div>
           </div>
 
-          <div class="timeline-item">
+          <div class="timeline-item reveal-item" data-edu-category="school">
             <span class="timeline-dot"></span>
-            <div class="card">
-              <p class="card-label">HIGHER SECONDARY</p>
-              <h2>Class 12th</h2>
-              <p class="muted">Swami Vivekanand Public Higher Secondary School, Khargone</p>
-              <span class="pill-badge">81%</span>
+            <div class="card edu-card">
+              <div class="edu-header">
+                <div>
+                  <p class="card-label">HIGHER SECONDARY</p>
+                  <h2>Class 12th</h2>
+                  <p class="muted">Swami Vivekanand Public Higher Secondary School, Khargone</p>
+                </div>
+                <span class="pill-badge">81%</span>
+              </div>
+
+              <button type="button" class="edu-details-btn" aria-expanded="false">
+                View Key Focus Areas +
+              </button>
+              <div class="edu-extra" hidden>
+                <ul class="bullet-list">
+                  <li>Strengthened analytical reasoning, mathematics, and disciplined study habits.</li>
+                  <li>Built the quantitative base needed for Computer Science & Engineering.</li>
+                </ul>
+              </div>
             </div>
           </div>
 
-          <div class="timeline-item">
+          <div class="timeline-item reveal-item" data-edu-category="school">
             <span class="timeline-dot"></span>
-            <div class="card">
-              <p class="card-label">SECONDARY</p>
-              <h2>Class 10th</h2>
-              <p class="muted">Swami Vivekanand Public Higher Secondary School, Khargone</p>
-              <span class="pill-badge">83%</span>
+            <div class="card edu-card">
+              <div class="edu-header">
+                <div>
+                  <p class="card-label">SECONDARY</p>
+                  <h2>Class 10th</h2>
+                  <p class="muted">Swami Vivekanand Public Higher Secondary School, Khargone</p>
+                </div>
+                <span class="pill-badge">83%</span>
+              </div>
+
+              <button type="button" class="edu-details-btn" aria-expanded="false">
+                View Key Focus Areas +
+              </button>
+              <div class="edu-extra" hidden>
+                <ul class="bullet-list">
+                  <li>Completed secondary board education with consistent academic performance.</li>
+                  <li>Developed curiosity for computers, structured learning, and creative expression.</li>
+                </ul>
+              </div>
             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">LEARNING SNAPSHOT</p>
+        <h2 class="section-title">Academic <span>Highlights</span></h2>
+
+        <div class="info-grid-3">
+          <div class="card reveal-item">
+            <div class="badge-icon">CSE</div>
+            <h3>Current Degree</h3>
+            <p class="muted">
+              2nd Year B.Tech in Computer Science & Engineering at CDGI, Indore.
+            </p>
+          </div>
+
+          <div class="card reveal-item">
+            <div class="badge-icon">81%</div>
+            <h3>Higher Secondary</h3>
+            <p class="muted">
+              Completed Class 12th from Swami Vivekanand Public Higher Secondary School, Khargone.
+            </p>
+          </div>
+
+          <div class="card reveal-item">
+            <div class="badge-icon">83%</div>
+            <h3>Secondary School</h3>
+            <p class="muted">
+              Completed Class 10th with strong foundational academics in Khargone.
+            </p>
           </div>
         </div>
       </div>
@@ -96,19 +196,5 @@
       </div>
     </div>
   </footer>
-  <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      const menuToggle = document.querySelector(".menu-toggle");
-      const navLinks = document.querySelector(".nav-links");
-
-      if (menuToggle && navLinks) {
-        menuToggle.addEventListener("click", (e) => {
-          e.preventDefault();
-          const isOpen = navLinks.classList.toggle("open");
-          menuToggle.setAttribute("aria-expanded", String(isOpen));
-        });
-      }
-    });
-  </script>
 </body>
 </html>

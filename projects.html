@@ -5,9 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Projects | Palak Mahajan</title>
   <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
 </head>
-   
+
 <body id="top">
+  <!-- Subtle Interactive Background Layer -->
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="ambient-orb orb-sage"></span>
+    <span class="ambient-orb orb-oat"></span>
+    <span class="ambient-orb orb-cursor"></span>
+  </div>
+
   <header class="navbar">
     <div class="container nav-inner">
       <a href="index.html" class="logo">Palak<span>.</span></a>
@@ -19,7 +27,7 @@
       >
         ☰
       </button>
-      <nav class="nav-links">
+      <nav class="nav-links" aria-label="Primary Navigation">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="education.html">Education</a>
@@ -32,17 +40,40 @@
     </div>
   </header>
 
-  <main>
+  <main class="site-main">
     <section class="section">
       <div class="container">
         <p class="eyebrow">WHAT I'VE WORKED ON</p>
         <h1 class="section-title">My <span>Projects</span></h1>
+        <p class="section-sub">
+          Practical software and analytics builds focused on logic, file handling, and clear workflows.
+        </p>
 
-        <div class="stack-lg">
-          <div class="card project-card">
+        <!-- Interactive Project Filter Tabs -->
+        <div class="tags reveal-item" id="project-filters">
+          <button type="button" class="hobby-pill interactive-pill active-pill" data-project-filter="all">
+            All Projects (2)
+          </button>
+          <button type="button" class="hobby-pill interactive-pill" data-project-filter="analytics">
+            AI & Analytics
+          </button>
+          <button type="button" class="hobby-pill interactive-pill" data-project-filter="python-cli">
+            Python CLI
+          </button>
+        </div>
+
+        <div class="stack-lg projects-stack">
+          <article class="card project-card reveal-item" data-project-category="analytics">
             <div class="project-top">
               <span class="card-label">Academic / Hackathon Project</span>
-              <span class="plus-icon">+</span>
+              <button
+                type="button"
+                class="project-toggle-btn"
+                aria-expanded="false"
+                aria-label="Toggle project summary"
+              >
+                +
+              </button>
             </div>
             <h2>AI-Powered Customer Feedback & Sentiment Analytics Platform</h2>
             <p class="muted">
@@ -71,17 +102,31 @@
               <li>Recommended response suggestions</li>
               <li>Email response simulation</li>
             </ul>
+
+            <div class="project-extra" hidden>
+              <p class="thought-quote">
+                "Organizing raw feedback into sentiment categories and clear action steps helps teams prioritize what needs attention first."
+              </p>
+            </div>
+
             <div class="tags">
               <span class="tag">Python</span>
               <span class="tag">Streamlit</span>
               <span class="tag">Sentiment Analysis</span>
             </div>
-          </div>
+          </article>
 
-          <div class="card project-card">
+          <article class="card project-card reveal-item" data-project-category="python-cli">
             <div class="project-top">
               <span class="card-label">Python Project</span>
-              <span class="plus-icon">+</span>
+              <button
+                type="button"
+                class="project-toggle-btn"
+                aria-expanded="false"
+                aria-label="Toggle project summary"
+              >
+                +
+              </button>
             </div>
             <h2>Command-Line Contact Book</h2>
             <p class="muted">
@@ -97,13 +142,20 @@
               <li>View recently added contacts</li>
               <li>Persistent storage using a text file</li>
             </ul>
+
+            <div class="project-extra" hidden>
+              <p class="thought-quote">
+                "A clean command-line menu paired with text-file persistence makes everyday CRUD operations easy to follow and test."
+              </p>
+            </div>
+
             <div class="tags">
               <span class="tag">Python</span>
               <span class="tag">File Handling</span>
               <span class="tag">Text File</span>
               <span class="tag">Command Line</span>
             </div>
-          </div>
+          </article>
         </div>
       </div>
     </section>
@@ -131,19 +183,5 @@
       </div>
     </div>
   </footer>
-  <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      const menuToggle = document.querySelector(".menu-toggle");
-      const navLinks = document.querySelector(".nav-links");
-
-      if (menuToggle && navLinks) {
-        menuToggle.addEventListener("click", (e) => {
-          e.preventDefault();
-          const isOpen = navLinks.classList.toggle("open");
-          menuToggle.setAttribute("aria-expanded", String(isOpen));
-        });
-      }
-    });
-  </script>
 </body>
 </html>

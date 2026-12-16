@@ -5,9 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Contact Me | Palak Mahajan</title>
   <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
 </head>
 
 <body id="top">
+  <!-- Subtle Interactive Background Layer -->
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="ambient-orb orb-sage"></span>
+    <span class="ambient-orb orb-oat"></span>
+    <span class="ambient-orb orb-cursor"></span>
+  </div>
+
   <header class="navbar">
     <div class="container nav-inner">
       <a href="index.html" class="logo">Palak<span>.</span></a>
@@ -19,7 +27,7 @@
       >
         ☰
       </button>
-      <nav class="nav-links">
+      <nav class="nav-links" aria-label="Primary Navigation">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="education.html">Education</a>
@@ -32,7 +40,7 @@
     </div>
   </header>
 
-  <main>
+  <main class="site-main">
     <section class="section">
       <div class="container">
         <p class="eyebrow">LET'S CONNECT</p>
@@ -40,53 +48,160 @@
         <p class="section-sub">Have a project idea or want to connect? Feel free to reach out.</p>
 
         <div class="contact-list">
-          <div class="card contact-row">
-            <span class="contact-key">Email</span>
-            <a href="mailto:mahajanpalak904@gmail.com" class="contact-val">
-              mahajanpalak904@gmail.com
-            </a>
+          <!-- Email Row with Logo -->
+          <div class="card contact-row reveal-item">
+            <div class="contact-identity">
+              <span class="contact-logo-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="contact-svg">
+                  <rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2" />
+                  <path d="M4.5 7l7.5 6 7.5-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <div>
+                <span class="contact-key">Email</span>
+                <p class="contact-subtext">Direct inbox for projects & opportunities</p>
+              </div>
+            </div>
+
+            <div class="contact-actions-group">
+              <a href="mailto:mahajanpalak904@gmail.com" class="contact-val">
+                mahajanpalak904@gmail.com
+              </a>
+              <button
+                type="button"
+                class="copy-email-btn"
+                data-email="mahajanpalak904@gmail.com"
+                aria-label="Copy email address"
+              >
+                Copy Email
+              </button>
+            </div>
           </div>
 
-          <div class="card contact-row">
-            <span class="contact-key">LinkedIn</span>
-            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-val">
+          <!-- LinkedIn Row with Logo -->
+          <div class="card contact-row reveal-item">
+            <div class="contact-identity">
+              <span class="contact-logo-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="contact-svg">
+                  <rect x="3.5" y="3.5" width="17" height="17" rx="3.5" fill="none" stroke="currentColor" stroke-width="2" />
+                  <circle cx="8" cy="9" r="1.2" fill="currentColor" />
+                  <path d="M8 12v5.5M12 12v5.5M12 14.5a2.5 2.5 0 0 1 5 0V17.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <div>
+                <span class="contact-key">LinkedIn</span>
+                <p class="contact-subtext">Connect for academic & developer updates</p>
+              </div>
+            </div>
+
+            <a
+              href="https://www.linkedin.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-val"
+            >
               View LinkedIn Profile ↗
             </a>
           </div>
 
-          <div class="card contact-row">
-            <span class="contact-key">GitHub</span>
-            <a href="https://github.com/palakmahjan904-art" target="_blank" rel="noopener noreferrer" class="contact-val">
+          <!-- GitHub Row with Logo -->
+          <div class="card contact-row reveal-item">
+            <div class="contact-identity">
+              <span class="contact-logo-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="contact-svg">
+                  <path
+                    d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 19 4.77 5.07 5.07 0 0 0 18.91 1S17.73.65 15 2.48a13.38 13.38 0 0 0-7 0C5.27.65 4.09 1 4.09 1A5.07 5.07 0 0 0 4 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </span>
+              <div>
+                <span class="contact-key">GitHub</span>
+                <p class="contact-subtext">Explore code, repositories & builds</p>
+              </div>
+            </div>
+
+            <a
+              href="https://github.com/palakmahjan904-art"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-val"
+            >
               View GitHub Profile ↗
             </a>
           </div>
+        </div>
+
+        <!-- Interactive Quick Message Draft Card -->
+        <div class="card contact-composer reveal-item">
+          <p class="card-label">QUICK MESSAGE</p>
+          <h2>Draft a Quick Note</h2>
+          <p class="muted">
+            Write a short message below to open your email app pre-filled or copy the draft easily.
+          </p>
+
+          <form id="quick-contact-form" class="contact-form">
+            <div class="form-row">
+              <label for="sender-name" class="form-label">Your Name</label>
+              <input
+                type="text"
+                id="sender-name"
+                name="senderName"
+                class="form-input"
+                placeholder="Enter your name"
+                required
+              />
+            </div>
+
+            <div class="form-row">
+              <label for="sender-message" class="form-label">Message</label>
+              <textarea
+                id="sender-message"
+                name="senderMessage"
+                rows="3"
+                class="form-textarea"
+                placeholder="Share a project idea, collaboration note, or greeting..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Open in Mail App</button>
+              <button type="button" id="copy-draft-btn" class="btn btn-secondary">Copy Draft</button>
+            </div>
+
+            <p class="contact-feedback" id="contact-feedback" role="status" aria-live="polite"></p>
+          </form>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="container footer-inner">
-      <div>
-        <p>Designed & developed by Palak Mahajan</p>
-        <p class="copyright">© 2026 Palak Mahajan. All rights reserved.</p>
+    <div class="container">
+      <div class="footer-top">
+        <h3 class="footer-heading">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="certifications.html">Certifications</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
       </div>
-      <a href="#top" class="back-to-top" aria-label="Back to top">↑</a>
+
+      <div class="footer-bottom">
+        <p class="copyright">© 2026 Palak Mahajan. Designed & developed by Palak Mahajan.</p>
+        <a href="#top" class="back-to-top" aria-label="Back to top">↑</a>
+      </div>
     </div>
   </footer>
-  <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      const menuToggle = document.querySelector(".menu-toggle");
-      const navLinks = document.querySelector(".nav-links");
-
-      if (menuToggle && navLinks) {
-        menuToggle.addEventListener("click", (e) => {
-          e.preventDefault();
-          const isOpen = navLinks.classList.toggle("open");
-          menuToggle.setAttribute("aria-expanded", String(isOpen));
-        });
-      }
-    });
-  </script>
 </body>
 </html>

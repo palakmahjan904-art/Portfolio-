@@ -5,10 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About Me | Palak Mahajan</title>
   <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
 </head>
 
-  
 <body id="top">
+  <!-- Subtle Interactive Background Layer -->
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="ambient-orb orb-sage"></span>
+    <span class="ambient-orb orb-oat"></span>
+    <span class="ambient-orb orb-cursor"></span>
+  </div>
+
   <header class="navbar">
     <div class="container nav-inner">
       <a href="index.html" class="logo">Palak<span>.</span></a>
@@ -20,7 +27,7 @@
       >
         ☰
       </button>
-      <nav class="nav-links">
+      <nav class="nav-links" aria-label="Primary Navigation">
         <a href="index.html">Home</a>
         <a href="about.html" class="active">About</a>
         <a href="education.html">Education</a>
@@ -33,13 +40,13 @@
     </div>
   </header>
 
-  <main>
+  <main class="site-main">
     <section class="section">
       <div class="container">
         <p class="eyebrow">GET TO KNOW ME</p>
         <h1 class="section-title">About <span>Me</span></h1>
 
-        <div class="card about-card">
+        <div class="card about-card reveal-item">
           <div class="avatar-box">PM</div>
           <div class="about-content">
             <h2>A curious learner with an interest in software development.</h2>
@@ -62,10 +69,25 @@
         <p class="eyebrow">FUTURE VISION</p>
         <h2 class="section-title">Career <span>Goal</span></h2>
 
-        <div class="tags">
-          <span class="hobby-pill">Become a Software Engineer</span>
-          <span class="hobby-pill">Become a Web Developer</span>
-          <span class="hobby-pill">Build practical, responsive web applications</span>
+        <div class="tags reveal-item" id="goal-pills">
+          <button type="button" class="hobby-pill interactive-pill active-pill" data-note="goal-eng">
+            Become a Software Engineer
+          </button>
+          <button type="button" class="hobby-pill interactive-pill" data-note="goal-web">
+            Become a Web Developer
+          </button>
+          <button type="button" class="hobby-pill interactive-pill" data-note="goal-apps">
+            Build practical, responsive web applications
+          </button>
+        </div>
+
+        <div class="card creative-spotlight reveal-item" id="goal-spotlight">
+          <p class="card-label">VISION SPOTLIGHT</p>
+          <h3 id="goal-title">Building Strong Engineering Foundations</h3>
+          <p class="muted" id="goal-desc">
+            Growing step by step in programming, logical thinking, and clean software design to
+            create reliable, useful solutions.
+          </p>
         </div>
       </div>
     </section>
@@ -75,10 +97,82 @@
         <p class="eyebrow">BEYOND CODING</p>
         <h2 class="section-title">Interests <span>& Hobbies</span></h2>
 
-        <div class="tags">
-          <span class="hobby-pill">Learning new technical skills</span>
-          <span class="hobby-pill">Sketching</span>
-          <span class="hobby-pill">Gardening</span>
+        <div class="tags reveal-item" id="hobby-pills">
+          <button type="button" class="hobby-pill interactive-pill active-pill" data-hobby="tech">
+            Learning new technical skills
+          </button>
+          <button type="button" class="hobby-pill interactive-pill" data-hobby="sketching">
+            Sketching
+          </button>
+          <button type="button" class="hobby-pill interactive-pill" data-hobby="gardening">
+            Gardening
+          </button>
+        </div>
+
+        <div class="card creative-spotlight reveal-item" id="hobby-spotlight">
+          <p class="card-label">PERSONAL NOTE</p>
+          <h3 id="hobby-title">Curiosity in Everyday Tech</h3>
+          <p class="muted" id="hobby-desc">
+            Exploring new tools, concepts, and hands-on experiments keeps learning exciting and
+            practical.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">CREATIVE REFLECTIONS</p>
+        <h2 class="section-title">Mini <span>Blogs</span> & Notes</h2>
+        <p class="section-sub">
+          Short thoughts on how code, patience, observation, and calm creativity connect.
+        </p>
+
+        <div class="info-grid-3">
+          <article class="card blog-card reveal-item">
+            <div class="blog-meta">
+              <span class="card-label">CODE & LOGIC</span>
+              <span class="blog-tag">2 min read</span>
+            </div>
+            <h3>Why Small Steps Beat Rushing</h3>
+            <p class="muted">
+              Whenever a concept or bug feels tricky, breaking it into tiny pieces makes the next
+              step clear. Steady daily effort builds real confidence without burnout.
+            </p>
+            <p class="thought-quote">
+              "Clarity comes when you solve one small piece honestly at a time."
+            </p>
+          </article>
+
+          <article class="card blog-card reveal-item">
+            <div class="blog-meta">
+              <span class="card-label">SKETCHING & UI</span>
+              <span class="blog-tag">2 min read</span>
+            </div>
+            <h3>What Sketching Teaches Layout</h3>
+            <p class="muted">
+              Sketching trains your eyes to notice balance, proportions, negative space, and focus—the
+              exact same things that make a clean web page easy to read.
+            </p>
+            <p class="thought-quote">
+              "Good visual rhythm is quiet, intentional, and easy on the eyes."
+            </p>
+          </article>
+
+          <article class="card blog-card reveal-item">
+            <div class="blog-meta">
+              <span class="card-label">GARDENING & GROWTH</span>
+              <span class="blog-tag">2 min read</span>
+            </div>
+            <h3>Patience Learned From Plants</h3>
+            <p class="muted">
+              Plants do not grow overnight just because you wish for it; they need light, water,
+              and time. Learning a craft works the exact same way.
+            </p>
+            <p class="thought-quote">
+              "Growth is quiet—keep watering the roots even on slow days."
+            </p>
+          </article>
         </div>
       </div>
     </section>
@@ -106,20 +200,5 @@
       </div>
     </div>
   </footer>
-  <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      const menuToggle = document.querySelector(".menu-toggle");
-      const navLinks = document.querySelector(".nav-links");
-
-      if (menuToggle && navLinks) {
-        menuToggle.addEventListener("click", (e) => {
-          e.preventDefault();
-          const isOpen = navLinks.classList.toggle("open");
-          menuToggle.setAttribute("aria-expanded", String(isOpen));
-        });
-      }
-    });
-  </script>
-
 </body>
 </html>

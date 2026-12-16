@@ -5,9 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Skills | Palak Mahajan</title>
   <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
 </head>
 
 <body id="top">
+  <!-- Subtle Interactive Background Layer -->
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="ambient-orb orb-sage"></span>
+    <span class="ambient-orb orb-oat"></span>
+    <span class="ambient-orb orb-cursor"></span>
+  </div>
+
   <header class="navbar">
     <div class="container nav-inner">
       <a href="index.html" class="logo">Palak<span>.</span></a>
@@ -19,7 +27,7 @@
       >
         ☰
       </button>
-      <nav class="nav-links">
+      <nav class="nav-links" aria-label="Primary Navigation">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="education.html">Education</a>
@@ -32,47 +40,110 @@
     </div>
   </header>
 
-  <main>
+  <main class="site-main">
     <section class="section">
       <div class="container">
+        <p class="eyebrow">TECHNICAL FOUNDATION</p>
         <h1 class="section-title">My <span>Skills</span></h1>
+        <p class="section-sub">
+          Core programming languages and web technologies I am actively practicing and building on.
+        </p>
 
-        <div class="grid-3">
-          <div class="card skill-card">
-            <div class="badge-icon">C</div>
+        <!-- Interactive Filter Tabs -->
+        <div class="tags reveal-item" id="skill-filters">
+          <button type="button" class="hobby-pill interactive-pill active-pill" data-skill-filter="all">
+            All Skills (6)
+          </button>
+          <button type="button" class="hobby-pill interactive-pill" data-skill-filter="programming">
+            Programming & Logic
+          </button>
+          <button type="button" class="hobby-pill interactive-pill" data-skill-filter="web">
+            Web Development
+          </button>
+        </div>
+
+        <div class="grid-3 skills-grid">
+          <!-- C Symbol -->
+          <article class="card skill-card reveal-item" data-skill-category="programming" data-skill-key="c">
+            <div class="skill-symbol-box" aria-hidden="true">
+              <svg viewBox="0 0 36 36" class="skill-svg">
+                <path d="M24.5 11.2A9.5 9.5 0 1 0 24.5 24.8" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+              </svg>
+            </div>
             <h2>C</h2>
             <p class="muted">Programming fundamentals</p>
-          </div>
+          </article>
 
-          <div class="card skill-card">
-            <div class="badge-icon">C++</div>
+          <!-- C++ Symbol -->
+          <article class="card skill-card reveal-item" data-skill-category="programming" data-skill-key="cpp">
+            <div class="skill-symbol-box" aria-hidden="true">
+              <svg viewBox="0 0 44 36" class="skill-svg">
+                <path d="M18.5 11.5A8.8 8.8 0 1 0 18.5 24.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                <path d="M25.5 15.5h5M28 13v5M33.5 15.5h5M36 13v5" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/>
+              </svg>
+            </div>
             <h2>C++</h2>
             <p class="muted">Programming and problem-solving</p>
-          </div>
+          </article>
 
-          <div class="card skill-card">
-            <div class="badge-icon">Py</div>
+          <!-- Python Symbol -->
+          <article class="card skill-card reveal-item" data-skill-category="programming" data-skill-key="python">
+            <div class="skill-symbol-box" aria-hidden="true">
+              <svg viewBox="0 0 36 36" class="skill-svg">
+                <path d="M12 18v-4.5A5.5 5.5 0 0 1 17.5 8h1A5.5 5.5 0 0 1 24 13.5V16H14.5A2.5 2.5 0 0 0 12 18.5V18z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+                <path d="M24 18v4.5A5.5 5.5 0 0 1 18.5 28h-1A5.5 5.5 0 0 1 12 22.5V20h9.5A2.5 2.5 0 0 0 24 17.5V18z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+                <circle cx="15.5" cy="11.2" r="1.3" fill="currentColor"/>
+                <circle cx="20.5" cy="24.8" r="1.3" fill="currentColor"/>
+              </svg>
+            </div>
             <h2>Python</h2>
             <p class="muted">Programming and DSA practice</p>
-          </div>
+          </article>
 
-          <div class="card skill-card">
-            <div class="badge-icon">HTML</div>
+          <!-- HTML Symbol -->
+          <article class="card skill-card reveal-item" data-skill-category="web" data-skill-key="html">
+            <div class="skill-symbol-box" aria-hidden="true">
+              <svg viewBox="0 0 36 36" class="skill-svg">
+                <path d="M9 8h18l-1.6 17.2L18 28l-7.4-2.8L9 8z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+                <path d="M13.5 14h9M14 19h8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+            </div>
             <h2>HTML</h2>
             <p class="muted">Web page structure</p>
-          </div>
+          </article>
 
-          <div class="card skill-card">
-            <div class="badge-icon">CSS</div>
+          <!-- CSS Symbol -->
+          <article class="card skill-card reveal-item" data-skill-category="web" data-skill-key="css">
+            <div class="skill-symbol-box" aria-hidden="true">
+              <svg viewBox="0 0 36 36" class="skill-svg">
+                <path d="M9 8h18l-1.6 17.2L18 28l-7.4-2.8L9 8z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+                <path d="M13.5 14.5h9l-.5 5.5-4 1.4-4-1.4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
             <h2>CSS</h2>
             <p class="muted">Currently learning</p>
-          </div>
+          </article>
 
-          <div class="card skill-card">
-            <div class="badge-icon">JS</div>
+          <!-- JavaScript Symbol -->
+          <article class="card skill-card reveal-item" data-skill-category="web" data-skill-key="js">
+            <div class="skill-symbol-box" aria-hidden="true">
+              <svg viewBox="0 0 36 36" class="skill-svg">
+                <rect x="7" y="7" width="22" height="22" rx="4" fill="none" stroke="currentColor" stroke-width="2.4"/>
+                <path d="M15.5 14v7.5a2.5 2.5 0 0 1-3.5 2.3M23.5 14.8c-.7-.6-1.5-.9-2.4-.9-1.5 0-2.5.8-2.5 2 0 1.3 1.1 1.8 2.5 2.3 1.5.5 2.6 1.1 2.6 2.5 0 1.4-1.2 2.4-2.8 2.4-1.2 0-2.2-.4-2.9-1.1" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
             <h2>JavaScript</h2>
             <p class="muted">Next learning goal</p>
-          </div>
+          </article>
+        </div>
+
+        <!-- Interactive Skill Focus Spotlight -->
+        <div class="card creative-spotlight reveal-item" id="skill-spotlight">
+          <p class="card-label">SKILL FOCUS NOTE</p>
+          <h3 id="skill-spotlight-title">Click any skill card to see how I use it</h3>
+          <p class="muted" id="skill-spotlight-desc">
+            Every skill is part of a steady learning journey—combining logical problem-solving with clean front-end presentation.
+          </p>
         </div>
 
         <p class="footnote">
@@ -82,7 +153,7 @@
     </section>
   </main>
 
- <footer class="footer">
+  <footer class="footer">
     <div class="container">
       <div class="footer-top">
         <h3 class="footer-heading">Quick Links</h3>
@@ -104,19 +175,5 @@
       </div>
     </div>
   </footer>
-  <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      const menuToggle = document.querySelector(".menu-toggle");
-      const navLinks = document.querySelector(".nav-links");
-
-      if (menuToggle && navLinks) {
-        menuToggle.addEventListener("click", (e) => {
-          e.preventDefault();
-          const isOpen = navLinks.classList.toggle("open");
-          menuToggle.setAttribute("aria-expanded", String(isOpen));
-        });
-      }
-    });
-  </script>
 </body>
 </html>
